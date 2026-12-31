@@ -6,6 +6,6 @@
 |---|---|
 | See all products | [KarthiX Labs](https://github.com/KarthixLabs) |
 | Create a KX ID | [KX Auth](https://kx-auth-two.vercel.app/sign-up) |
-| Report a problem or share an idea | [KX Auth](https://github.com/KarthixLabs/kx-auth/issues/new/choose), [KX Mapla](https://github.com/KarthixLabs/kx-mapla/issues/new/choose) |
+| Report a problem or share an idea | [KX Auth](https://github.com/KarthixLabs/kx-auth/issues/new/choose), [KX Mapla](https://github.com/KarthixLabs/kx-mapla/issues/new/choose), [KriX OS](https://github.com/KarthixLabs/krix-os/issues/new/choose) |
 | Meet the founder | [@coder-mrjk](https://github.com/coder-mrjk) |
 | Write something private | karthixlabs@gmail.com |
